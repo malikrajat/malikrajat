@@ -43,7 +43,7 @@
 | **Core stack** | Angular · React · TypeScript · Node.js · design systems · micro-frontends · AI |
 | **Location** | Gurgaon, IN |
 | **Open to** | Architect / senior-lead engineering roles — remote, hybrid or on-site |
-| **Contact** | [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mr.rajatmalik@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/errajatmalik/) |
+| **Contact** | [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@rajatmalik.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/errajatmalik/) |
 
 ---
 
@@ -69,11 +69,11 @@
 </td>
 <td align="center" width="14%">
 <img src="https://img.icons8.com/color/96/000000/visual-studio-code-2019.png" width="48"/><br>
-<b>2</b><br>VS Code Extensions
+<b>4</b><br>VS Code Extensions
 </td>
 <td align="center" width="14%">
 <img src="https://img.icons8.com/color/96/000000/computer.png" width="48"/><br>
-<b>2</b><br>Desktop Apps
+<b>4</b><br>Desktop Apps
 </td>
 <td align="center" width="14%">
 <img src="https://img.icons8.com/color/96/000000/microphone.png" width="48"/><br>
@@ -239,11 +239,30 @@ Software Engineer — delivered frontend features for enterprise and telecom cli
 | Technical Articles | 150+ | Medium · Dev.to · Substack · Hashnode |
 | NPM Packages | 30+ | `rm-range-slider` · `rm-carousel` · `rm-ng-pdf-viewer` · `rm-ng-video-player` · `rm-ng-dynamic-layout` · `rm-pushnotify` · `@codewithrajat/rm-ng-structure-pdf` and more |
 | Chrome Extensions | 5 | QuickOCR · readLoude · AI Reply Assistant |
-| VS Code Extensions | 2 | Dead CSS Cleaner · File Coverage Insight |
-| Desktop Apps | 2 | DeepWork · JsSandbox |
+| VS Code Extensions | 4 | npmDepScript · CommitWriter · Dead CSS Cleaner · File Coverage Insight |
+| JetBrains Plugins | 1 | Commit Generator |
+| Desktop Apps | 4 | JsSandbox · Snapleaf · Deepwork · HabbitPilot |
+| Live Products | 8 | Portfolio · Daily Milk · DeepWork · MetaPurge · Canvas Studio · Role Fit Analyzer · JsSandbox · Snapleaf |
 | Conference Talks | 3 | National tech conferences |
 
 > Every library ships with zero/minimal dependencies, tree-shakable & SSR-safe APIs, full TypeScript typings, and accessibility + performance budgets.
+
+### Developer tools & extensions
+
+**VS Code**
+
+| Extension | What it does | Marketplace | Source |
+|---|---|---|---|
+| **npmDepScript** | Run `package.json` scripts with one click and audit outdated, deprecated and vulnerable dependencies. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.npm-dep-script) | [GitHub](https://github.com/malikrajat/npmDepScript) |
+| **CommitWriter** | Generate AI commit messages from staged Git diffs — bring your own provider, keys stay in the OS keychain. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.CommitWriter) | [GitHub](https://github.com/malikrajat/CommitWriter) |
+| **Dead CSS Cleaner** | Detect unused CSS selectors in React and Angular components with real-time analysis. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.dead-css-cleaner) | [GitHub](https://github.com/malikrajat/dead-css-cleaner) |
+| **File Coverage Insight** | Real-time test coverage for TypeScript/JavaScript projects with framework auto-detection. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.file-coverage-insight) | [GitHub](https://github.com/malikrajat/file-coverage-insight) |
+
+**JetBrains**
+
+| Plugin | What it does | Marketplace | Source |
+|---|---|---|---|
+| **Commit Generator** | Reads selected changes, generates a Conventional Commit message and fills the IDE commit field — you review and commit. | [Marketplace](https://plugins.jetbrains.com/plugin/36380-commit-generator) | [GitHub](https://github.com/malikrajat/commit-generator) |
 
 ### Library index
 
@@ -264,8 +283,22 @@ Software Engineer — delivered frontend features for enterprise and telecom cli
 - **Video Player** — `@codewithrajat/rm-ng-video-player`
 - **Toast Notifications** — `rm-toast-notification`
 - **Chrome:** QuickOCR · readLoude · AI Reply Assistant
-- **VS Code:** Dead CSS Cleaner · File Coverage Insight
-- **Desktop:** DeepWork · JsSandbox
+- **VS Code:** npmDepScript · CommitWriter · Dead CSS Cleaner · File Coverage Insight
+- **JetBrains:** Commit Generator
+- **Desktop:** JsSandbox · Snapleaf
+
+### Live products & websites
+
+| Product | Type | Live | Source |
+|---|---|---|---|
+| **Daily Milk** — milk deliveries, dairy operations and stock management | Web | [dailymilk.rajatmalik.dev](https://dailymilk.rajatmalik.dev/) | [dailymilk](https://github.com/malikrajat/dailymilk) |
+| **Portfolio** — experience, writing and selected work | Web | [rajatmalik.dev](https://rajatmalik.dev/) | [malikrajat.github.io](https://github.com/malikrajat/malikrajat.github.io) |
+| **DeepWork** — local-first focus timer, tasks, habits and planning | Web + Desktop | [app](https://app.deepwork.rajatmalik.dev/) · [site](https://deepwork.rajatmalik.dev/) | [deepwork](https://github.com/malikrajat/deepwork) · [deepwork-site](https://github.com/malikrajat/deepwork-site) |
+| **MetaPurge** — strip GPS, camera serials and edit history from images in the browser | Web | [metapurge.rajatmalik.dev](https://metapurge.rajatmalik.dev/) | Private |
+| **Canvas Studio** — AI art director for turning words and references into finished visuals | Web | [canvas.rajatmalik.dev](https://canvas.rajatmalik.dev/) | Private |
+| **Role Fit Analyzer** — privacy-first resume fit, ATS optimization and LaTeX studio | Web | [checkrolefit.rajatmalik.dev](https://checkrolefit.rajatmalik.dev/) | Private |
+| **JsSandbox** — cross-platform desktop JavaScript / TypeScript playground | Desktop | [jsandbox.rajatmalik.dev](https://jsandbox.rajatmalik.dev/) | [JsSandbox](https://github.com/malikrajat/JsSandbox) |
+| **Snapleaf** — local-first screenshot capture and annotation studio | Desktop | [snapleaf.rajatmalik.dev](https://snapleaf.rajatmalik.dev/) | [snapleaf](https://github.com/malikrajat/snapleaf) |
 
 ---
 
@@ -283,8 +316,12 @@ Sorted from highest stars / downloads to lowest:
 | [rm-range-slider](https://github.com/malikrajat/rm-range-slider) — dual-thumb range slider | ![stars](https://img.shields.io/github/stars/malikrajat/rm-range-slider?style=flat-square) | ![downloads](https://img.shields.io/npm/dw/rm-range-slider?style=flat-square) |
 | [JsSandbox](https://github.com/malikrajat/JsSandbox) — desktop JavaScript playground | ![stars](https://img.shields.io/github/stars/malikrajat/JsSandbox?style=flat-square) | Desktop app |
 | [rm-ng-video-player](https://github.com/malikrajat/rm-ng-video-player) — Angular video player | ![stars](https://img.shields.io/github/stars/malikrajat/rm-ng-video-player?style=flat-square) | ![downloads](https://img.shields.io/npm/dw/@codewithrajat/rm-ng-video-player?style=flat-square) |
-| [DeepWork](https://github.com/malikrajat/deepwork) — focus & productivity app | ![stars](https://img.shields.io/github/stars/malikrajat/deepwork?style=flat-square) | Desktop app |
+| [DeepWork](https://github.com/malikrajat/deepwork) — focus & productivity app | ![stars](https://img.shields.io/github/stars/malikrajat/deepwork?style=flat-square) | Web + desktop |
 | [rm-ng-pdf-viewer](https://github.com/malikrajat/rm-ng-pdf-viewer) — Angular PDF viewer | ![stars](https://img.shields.io/github/stars/malikrajat/rm-ng-pdf-viewer?style=flat-square) | — |
+| [Snapleaf](https://github.com/malikrajat/snapleaf) — local-first screenshot studio | ![stars](https://img.shields.io/github/stars/malikrajat/snapleaf?style=flat-square) | Desktop app |
+| [Commit Generator](https://github.com/malikrajat/commit-generator) — JetBrains AI commit messages | ![stars](https://img.shields.io/github/stars/malikrajat/commit-generator?style=flat-square) | JetBrains plugin |
+| [npmDepScript](https://github.com/malikrajat/npmDepScript) — package scripts & dependency health | ![stars](https://img.shields.io/github/stars/malikrajat/npmDepScript?style=flat-square) | VS Code extension |
+| [CommitWriter](https://github.com/malikrajat/CommitWriter) — AI commit messages in VS Code | ![stars](https://img.shields.io/github/stars/malikrajat/CommitWriter?style=flat-square) | VS Code extension |
 
 ---
 
@@ -385,7 +422,7 @@ Angular 21 video player — signal-based architecture, zoneless.
 <td width="50%" align="left" valign="top">
 
 <b><a href="https://github.com/malikrajat/deepwork">DeepWork</a></b><br/>
-Focus and productivity app — Tauri 2 + Angular 21 + SQLite.
+Focus and productivity app — web + Tauri 2 + Angular 21 + SQLite.
 
 <br/><br/>
 <img src="https://img.shields.io/github/stars/malikrajat/deepwork?style=social" alt="stars"/>
@@ -402,6 +439,30 @@ Angular PDF viewer — zoom, navigation, light/dark theme.
 <img src="https://img.shields.io/github/stars/malikrajat/rm-ng-pdf-viewer?style=social" alt="stars"/>
 <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white" alt="Angular"/>
 <img src="https://img.shields.io/badge/PDF-FF0000?logo=adobeacrobatreader&logoColor=white" alt="PDF"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="top">
+
+<b><a href="https://github.com/malikrajat/snapleaf">Snapleaf</a></b> · <a href="https://snapleaf.rajatmalik.dev/">Live</a><br/>
+Local-first screenshot studio — capture, annotate and keep every pixel local.
+
+<br/><br/>
+<img src="https://img.shields.io/github/stars/malikrajat/snapleaf?style=social" alt="stars"/>
+<img src="https://img.shields.io/badge/Desktop-4F46E5?logo=tauri&logoColor=white" alt="Desktop"/>
+<img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" alt="TypeScript"/>
+
+</td>
+<td width="50%" align="left" valign="top">
+
+<b><a href="https://github.com/malikrajat/commit-generator">Commit Generator</a></b> · <a href="https://plugins.jetbrains.com/plugin/36380-commit-generator">Marketplace</a><br/>
+JetBrains plugin — Conventional Commit messages from selected changes.
+
+<br/><br/>
+<img src="https://img.shields.io/github/stars/malikrajat/commit-generator?style=social" alt="stars"/>
+<img src="https://img.shields.io/badge/JetBrains-000000?logo=jetbrains&logoColor=white" alt="JetBrains"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
 
 </td>
 </tr>
@@ -485,7 +546,7 @@ Subscribe to my newsletter [The Angular Insider](https://www.linkedin.com/newsle
 
 **Professional**
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mr.rajatmalik@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@rajatmalik.dev)
 <br/>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/errajatmalik)
 <br/>
