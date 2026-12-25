@@ -51,31 +51,45 @@
 
 <table align="center">
 <tr>
-<td align="center" width="14%">
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/clock.png" width="48"/><br>
 <b>15+ Years</b><br>Experience
 </td>
-<td align="center" width="14%">
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/news.png" width="48"/><br>
 <b>150+</b><br>Articles
 </td>
-<td align="center" width="14%">
+<td align="center" width="20%">
+<img src="https://img.icons8.com/color/96/000000/open-source.png" width="48"/><br>
+<b>30+</b><br>Open-Source Projects
+</td>
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/package.png" width="48"/><br>
-<b>30+</b><br>NPM Packages
+<b>18</b><br>NPM Packages
 </td>
-<td align="center" width="14%">
+<td align="center" width="20%">
+<img src="https://img.icons8.com/color/96/000000/globe.png" width="48"/><br>
+<b>11</b><br>Live Products
+</td>
+</tr>
+<tr>
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/chrome.png" width="48"/><br>
-<b>5</b><br>Chrome Extensions
+<b>3</b><br>Chrome Extensions
 </td>
-<td align="center" width="14%">
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/visual-studio-code-2019.png" width="48"/><br>
 <b>4</b><br>VS Code Extensions
 </td>
-<td align="center" width="14%">
-<img src="https://img.icons8.com/color/96/000000/computer.png" width="48"/><br>
-<b>4</b><br>Desktop Apps
+<td align="center" width="20%">
+<img src="https://img.icons8.com/color/96/000000/jetbrains.png" width="48"/><br>
+<b>1</b><br>JetBrains Plugin
 </td>
-<td align="center" width="14%">
+<td align="center" width="20%">
+<img src="https://img.icons8.com/color/96/000000/computer.png" width="48"/><br>
+<b>5</b><br>Desktop Apps
+</td>
+<td align="center" width="20%">
 <img src="https://img.icons8.com/color/96/000000/microphone.png" width="48"/><br>
 <b>3</b><br>Conf Talks
 </td>
@@ -89,6 +103,8 @@
 Frontend architect and lead engineer with **15+ years** building large-scale web products for enterprise, energy, telecom and fintech teams — the last **6+ years at Siemens**, before that at **HCL** and **Siemens Energy**. I own the technical direction — architecture, performance, accessibility, testing and release quality — and stay hands-on in the code that delivers it.
 
 I work across the full stack: frontend architecture with Angular, React and TypeScript, backend services with Node.js, and AI-native features built with Copilot and LLM APIs.
+
+Alongside client work, I design, build and ship my own developer tooling and products — **30+ open-source projects** (18 npm packages, 3 Chrome extensions, 4 VS Code extensions, 1 JetBrains plugin and 5 desktop apps) and **11 live web and desktop products**.
 
 My work lands in three places: modernising legacy Angular and React platforms without stalling delivery, setting up design systems and micro-frontend boundaries so teams ship independently, and lifting Core Web Vitals on products where speed directly affects revenue.
 
@@ -236,13 +252,14 @@ Software Engineer — delivered frontend features for enterprise and telecom cli
 
 | Category | Count | Highlights |
 |---|---|---|
+| Open-Source Projects | 30+ | 18 npm packages · 3 Chrome extensions · 4 VS Code extensions · 1 JetBrains plugin · 5 desktop apps |
 | Technical Articles | 150+ | Medium · Dev.to · Substack · Hashnode |
-| NPM Packages | 30+ | `rm-range-slider` · `rm-carousel` · `rm-ng-pdf-viewer` · `rm-ng-video-player` · `rm-ng-dynamic-layout` · `rm-pushnotify` · `@codewithrajat/rm-ng-structure-pdf` and more |
-| Chrome Extensions | 5 | QuickOCR · readLoude · AI Reply Assistant |
+| NPM Packages | 18 | `rm-range-slider` · `rm-ng-range-slider` · `rm-carousel` · `rm-ng-pdf-viewer` · `rm-ng-video-player` · `rm-ng-dynamic-layout` · `rm-pushnotify` · `@codewithrajat/rm-ng-structure-pdf` · `about-rajat` and more |
+| Chrome Extensions | 3 | QuickOCR · readLoude · AI Reply Assistant |
 | VS Code Extensions | 4 | npmDepScript · CommitWriter · Dead CSS Cleaner · File Coverage Insight |
 | JetBrains Plugins | 1 | Commit Generator |
-| Desktop Apps | 4 | JsSandbox · Snapleaf · Deepwork · HabbitPilot |
-| Live Products | 8 | Portfolio · Daily Milk · DeepWork · MetaPurge · Canvas Studio · Role Fit Analyzer · JsSandbox · Snapleaf |
+| Desktop Apps | 5 | DeepWork · JsSandbox · Snapleaf · AtlasGit · Kestrel |
+| Live Products | 11 | Portfolio · DeepWork Web App · Daily Milk · MetaPurge · Canvas Studio · Role Fit Analyzer · DeepWork · JsSandbox · Snapleaf · AtlasGit · Kestrel |
 | Conference Talks | 3 | National tech conferences |
 
 > Every library ships with zero/minimal dependencies, tree-shakable & SSR-safe APIs, full TypeScript typings, and accessibility + performance budgets.
@@ -253,20 +270,21 @@ Software Engineer — delivered frontend features for enterprise and telecom cli
 
 | Extension | What it does | Marketplace | Source |
 |---|---|---|---|
-| **npmDepScript** | Run `package.json` scripts with one click and audit outdated, deprecated and vulnerable dependencies. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.npm-dep-script) | [GitHub](https://github.com/malikrajat/npmDepScript) |
-| **CommitWriter** | Generate AI commit messages from staged Git diffs — bring your own provider, keys stay in the OS keychain. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.CommitWriter) | [GitHub](https://github.com/malikrajat/CommitWriter) |
-| **Dead CSS Cleaner** | Detect unused CSS selectors in React and Angular components with real-time analysis. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.dead-css-cleaner) | [GitHub](https://github.com/malikrajat/dead-css-cleaner) |
-| **File Coverage Insight** | Real-time test coverage for TypeScript/JavaScript projects with framework auto-detection. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.file-coverage-insight) | [GitHub](https://github.com/malikrajat/file-coverage-insight) |
+| **npmDepScript** | Run npm, pnpm, Yarn and Bun scripts from `package.json`, the sidebar or a dashboard — and audit outdated, deprecated and vulnerable dependencies. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.npm-dep-script) | [GitHub](https://github.com/malikrajat/npmDepScript) |
+| **CommitWriter** | Generate AI commit messages from staged Git diffs with OpenAI, Claude, Gemini, DeepSeek or local models — keys stay in the OS keychain. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.CommitWriter) | [GitHub](https://github.com/malikrajat/CommitWriter) |
+| **Dead CSS Cleaner** | Detect unused CSS selectors across React, Angular, Vue, Svelte, Astro and plain HTML/CSS — with nested-selector analysis and one-click fixes. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.dead-css-cleaner) | [GitHub](https://github.com/malikrajat/dead-css-cleaner) |
+| **File Coverage Insight** | Show line, branch, function and statement coverage from Jest, Vitest, Karma, c8 and LCOV reports in the status bar, on hover and in the gutter. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RajatMalik.file-coverage-insight) | [GitHub](https://github.com/malikrajat/file-coverage-insight) |
 
 **JetBrains**
 
 | Plugin | What it does | Marketplace | Source |
 |---|---|---|---|
-| **Commit Generator** | Reads selected changes, generates a Conventional Commit message and fills the IDE commit field — you review and commit. | [Marketplace](https://plugins.jetbrains.com/plugin/36380-commit-generator) | [GitHub](https://github.com/malikrajat/commit-generator) |
+| **Commit Generator** | Reads selected changes in the Commit panel, generates a Conventional Commit message with OpenAI, Claude, Gemini, DeepSeek, Ollama and more, and fills the IDE commit field — keys stay in the OS keychain. | [Marketplace](https://plugins.jetbrains.com/plugin/36380-commit-generator) | [GitHub](https://github.com/malikrajat/commit-generator) |
 
 ### Library index
 
 - **Range Slider** — `rm-range-slider` (dual-thumb, keyboard, zero-dependency)
+- **Angular Range Slider** — `rm-ng-range-slider` (signals, reactive forms, SSR-safe)
 - **Carousel** — `rm-carousel` (touch, lazy loading, virtual scrolling)
 - **Image Slider** — `rm-image-slider` (lightbox, YouTube/MP4)
 - **Star Rating** — `rm-ng-star-rating`
@@ -282,23 +300,27 @@ Software Engineer — delivered frontend features for enterprise and telecom cli
 - **Structured PDF** — `@codewithrajat/rm-ng-structure-pdf`
 - **Video Player** — `@codewithrajat/rm-ng-video-player`
 - **Toast Notifications** — `rm-toast-notification`
+- **CLI Business Card** — `about-rajat` (run with `npx about-rajat`)
 - **Chrome:** QuickOCR · readLoude · AI Reply Assistant
 - **VS Code:** npmDepScript · CommitWriter · Dead CSS Cleaner · File Coverage Insight
 - **JetBrains:** Commit Generator
-- **Desktop:** JsSandbox · Snapleaf
+- **Desktop:** DeepWork · JsSandbox · Snapleaf · AtlasGit · Kestrel
 
 ### Live products & websites
 
 | Product | Type | Live | Source |
 |---|---|---|---|
-| **Daily Milk** — milk deliveries, dairy operations and stock management | Web | [dailymilk.rajatmalik.dev](https://dailymilk.rajatmalik.dev/) | [dailymilk](https://github.com/malikrajat/dailymilk) |
-| **Portfolio** — experience, writing and selected work | Web | [rajatmalik.dev](https://rajatmalik.dev/) | [malikrajat.github.io](https://github.com/malikrajat/malikrajat.github.io) |
-| **DeepWork** — local-first focus timer, tasks, habits and planning | Web + Desktop | [app](https://app.deepwork.rajatmalik.dev/) · [site](https://deepwork.rajatmalik.dev/) | [deepwork](https://github.com/malikrajat/deepwork) · [deepwork-site](https://github.com/malikrajat/deepwork-site) |
+| **Portfolio** — hand-written HTML/CSS portfolio with experience, writing and selected work | Web | [rajatmalik.dev](https://rajatmalik.dev/) | [malikrajat.github.io](https://github.com/malikrajat/malikrajat.github.io) |
+| **DeepWork Web App** — Pomodoro focus, tasks, habits, journal and analytics in the browser | Web | [app.deepwork.rajatmalik.dev](https://app.deepwork.rajatmalik.dev/) | [deepwork](https://github.com/malikrajat/deepwork) |
+| **Daily Milk** — milk deliveries, rates, payments and stock management | Web | [dailymilk.rajatmalik.dev](https://dailymilk.rajatmalik.dev/) | [dailymilk](https://github.com/malikrajat/dailymilk) |
 | **MetaPurge** — strip GPS, camera serials and edit history from images in the browser | Web | [metapurge.rajatmalik.dev](https://metapurge.rajatmalik.dev/) | Private |
 | **Canvas Studio** — AI art director for turning words and references into finished visuals | Web | [canvas.rajatmalik.dev](https://canvas.rajatmalik.dev/) | Private |
 | **Role Fit Analyzer** — privacy-first resume fit, ATS optimization and LaTeX studio | Web | [checkrolefit.rajatmalik.dev](https://checkrolefit.rajatmalik.dev/) | Private |
-| **JsSandbox** — cross-platform desktop JavaScript / TypeScript playground | Desktop | [jsandbox.rajatmalik.dev](https://jsandbox.rajatmalik.dev/) | [JsSandbox](https://github.com/malikrajat/JsSandbox) |
-| **Snapleaf** — local-first screenshot capture and annotation studio | Desktop | [snapleaf.rajatmalik.dev](https://snapleaf.rajatmalik.dev/) | [snapleaf](https://github.com/malikrajat/snapleaf) |
+| **DeepWork** — local-first focus timer, task manager, habit tracker and planner | Desktop | [deepwork.rajatmalik.dev](https://deepwork.rajatmalik.dev/) | [deepwork](https://github.com/malikrajat/deepwork) |
+| **JsSandbox** — cross-platform desktop JavaScript / TypeScript playground with Node.js, browser and hybrid runtimes | Desktop | [jsandbox.rajatmalik.dev](https://jsandbox.rajatmalik.dev/) | [JsSandbox](https://github.com/malikrajat/JsSandbox) |
+| **Snapleaf** — private offline screenshot, screen-recording, OCR and annotation studio | Desktop | [snapleaf.rajatmalik.dev](https://snapleaf.rajatmalik.dev/) | [snapleaf](https://github.com/malikrajat/snapleaf) |
+| **AtlasGit** — local-first visual Git workbench with lane map, conflict studio and Atlas AI | Desktop | [atlesgit.rajatmalik.dev](https://atlesgit.rajatmalik.dev/) | [AtlasGit](https://github.com/malikrajat/AtlasGit) |
+| **Kestrel** — private, offline file manager for Windows 11 and Linux | Desktop | [kestrel.rajatmalik.dev](https://kestrel.rajatmalik.dev/) | [kestrel](https://github.com/malikrajat/kestrel) |
 
 ---
 
